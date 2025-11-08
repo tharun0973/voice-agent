@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riverwood AI Voice Agent</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Miss Riverwood</h1>
+            <p class="subtitle">Your friendly Riverwood Projects concierge. Namaste, chai pe li?</p>
+        </header>
+
+        <section id="conversation" class="conversation" aria-live="polite"></section>
+
+        <form id="chat-form" class="controls" autocomplete="off">
+            <label class="sr-only" for="user-input">Type your message</label>
+            <textarea id="user-input" name="user-input" rows="2" placeholder="Say hello or ask for an update..."></textarea>
+
+            <div class="button-row">
+                <label class="checkbox">
+                    <input type="checkbox" id="simulate-update" />
+                    <span>Include construction update</span>
+                </label>
+                <div class="actions">
+                    <button type="button" id="record-btn">🎙️ Hold to record</button>
+                    <button type="submit" class="primary">Send</button>
+                </div>
+            </div>
+        </form>
+
+        <section class="status" id="status"></section>
+    </main>
+
+    <audio id="audio-player" hidden></audio>
+
+    <script src="/static/script.js" type="module"></script>
+</body>
+</html>
